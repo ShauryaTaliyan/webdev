@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+div {
+  width: 570px;
+  height: 100px;
+  background-color: black;
+  border: 10px solid red;
+  animation-name: myAnimation, border, width, pos;
+  animation-duration: 1s, 1s, 1s, 1s;
+  position: relative;
+}
+
+@keyframes myAnimation {
+  from {background-color: red;}
+  to {background-color: black;}
+}
+@keyframes border{
+	from{border: 5px solid black;}
+    to{border: 10px solid red;}
+}
+
+@keyframes width
+{
+from{width: 100px}
+to{width: 570px}
+}
+@keyframes pos
+{
+	0%{top: 200px}
+    10%{top: 0px}
+    20%{top: 200px}
+    30%{top: 0px}
+    40%{top: 200px}
+    50%{top: 0px}
+    60%{top: 200px}
+    70%{top: 0px}
+    80%{top: 200px}
+    90%{top: 0px}
+    100%{top: 200px}
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Animation</h1>
+
+<div></div>
+
+<p><b>Note:</b> Chaiyaan Chaiyaan</p>
+
+</body>
+</html>
+
+
