@@ -2,53 +2,32 @@
 <html>
 <head>
 <style> 
-div {
-  width: 570px;
-  height: 100px;
-  background-color: black;
-  border: 10px solid red;
-  animation-name: myAnimation, border, width, pos;
-  animation-duration: 1s, 1s, 1s, 1s;
+*{background-color: aqua;}
+img {
+  width: 100px;
+  animation-name: fly;
+  animation-duration:10s;
   position: relative;
 }
-
-@keyframes myAnimation {
-  from {background-color: red;}
-  to {background-color: black;}
-}
-@keyframes border{
-	from{border: 5px solid black;}
-    to{border: 10px solid red;}
-}
-
-@keyframes width
+@keyframes fly
 {
-from{width: 100px}
-to{width: 570px}
+	0%{top: 300px;left: 40px; transform: rotate(0deg);}
+    10%{top: 0px;left: 80px; transform: rotate(180deg);}
+    20%{top: 300px; left: 120px; transform: rotate(360deg);}
+    30%{top: 0px;left: 160px; transform: rotate(540deg);} 
+    40%{top: 300px; left: 200px; transform: rotate(720deg);}
+    50%{top: 0px;left: 240px; transform: rotate(900deg);}
+    60%{top: 300px; left: 280px; transform: rotate(1080deg);}
+    70%{top: 0px;left: 320px; transform: rotate(1260deg);}
+    80%{top: 300px; left: 360px; transform: rotate(1440deg);}
+    90%{top: 0px;left: 400px; transform: rotate(1620deg);}
+    100%{top: 300px; left: 440px; transform: rotate(1800deg);}
 }
-@keyframes pos
-{
-	0%{top: 200px}
-    10%{top: 0px}
-    20%{top: 200px}
-    30%{top: 0px}
-    40%{top: 200px}
-    50%{top: 0px}
-    60%{top: 200px}
-    70%{top: 0px}
-    80%{top: 200px}
-    90%{top: 0px}
-    100%{top: 200px}
-}
+
 </style>
 </head>
 <body>
-
-<h1>CSS Animation</h1>
-
-<div></div>
-
-<p><b>Note:</b> Chaiyaan Chaiyaan</p>
+<img src="./5777182.png" alt="">
 
 </body>
 </html>

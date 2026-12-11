@@ -5,19 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        
         #a
         {
+            transform: translate(150px,150px);
             width: 400px;
             height: 400px;
             background: red;
         }
-        @media(min-width: 600px)
+        @media(min-width: 600px) and (max-width:768px)
         {
-            #a{background-color: yellow;}
+            #a{background-color: yellow; border-radius: 50%;}
         }
         @media(min-width: 768px)
         {
-            #a{background-color: blue;}
+            #a{background-color: blue;transform:translate(150px,150px) rotate(45deg) ;}
+        }
+        @media(min-width: 200px) and (max-width:600px)
+        {
+            #a{background-color: yellow;border: 5px solid black;}
         }
     </style>
 </head>

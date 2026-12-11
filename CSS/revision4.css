@@ -1,0 +1,31 @@
+h1{
+    display: inline;
+}
+#parent{
+    display: flex;
+    justify-content: space-around;
+    border: 3px solid black;
+    border-radius: 5px;
+    width: 500px;
+    height: 400px;
+}
+.a
+{
+    margin-top: 10px;
+    border: 2px solid pink; height: max-content;
+}
+#parent2
+{
+    display: grid;
+    grid-template-columns: auto auto;
+     border: 3px solid black;
+    border-radius: 5px;
+    width: 500px;
+    height: 400px;
+}
+.b
+{
+    width: 50px;
+    height: 50px;
+    border: 3px solid pink;
+}

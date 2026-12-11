@@ -3,7 +3,7 @@ div {
     width: 100px;
     height: 100px;
     background-color: blue;
-    transition: width 0.3s, height 0.3s, background-color 0.4s, transform 0.5s;
+    transition: width 0.3s, height 0.3s, background-color 0.4s, transform 10s, border-radius 1s;
     border: 5px solid black;
     border-radius: 4px;
 }
@@ -16,7 +16,9 @@ div:hover {
     text-align: center;
     font-size: larger;
     display: flex;align-items: center;justify-content: center;
-    transform:rotate(360deg);
+    transform:rotate(10000000000deg) translate(190%,50%) ;
+    border-radius: 100%;
+    display: flex;
 }
 #box1{transition-timing-function: linear;}
 #box2{transition-timing-function: ease;}
